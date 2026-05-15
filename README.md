@@ -2,6 +2,8 @@
 List of MCP (Model Context Protocol) Projects with Full Implementation codes
 
 
+▶ How to Build an MCP Style Routed AI Agent System with Dynamic Tool Exposure Planning, Execution, and Context Injection [Codes](https://github.com/Marktechpost/AI-Agents-Projects-Tutorials/blob/main/MCP%20Codes/mcp_tool_router_autonomous_ai_agents_Marktechpost.ipynb) [Tutorial](https://www.marktechpost.com/2026/05/15/how-to-build-an-mcp-style-routed-ai-agent-system-with-dynamic-tool-exposure-planning-execution-and-context-injection/)
+
 ▶ How to Design a Production-Ready AI Agent That Automates Google Colab Workflows Using Colab-MCP, MCP Tools, FastMCP, and Kernel Execution [Codes](https://github.com/Marktechpost/AI-Tutorial-Codes-Included/blob/main/MCP%20Codes/Wiring_AI_Agents_to_Google_Colab_MCP_Deep_Dive_Marktechpost.ipynb) [Tutorial](https://www.marktechpost.com/2026/03/23/how-to-design-a-production-ready-ai-agent-that-automates-google-colab-workflows-using-colab-mcp-mcp-tools-fastmcp-and-kernel-execution/)
 
 ▶ How to Build a Stateless, Secure, and Asynchronous MCP-Style Protocol for Scalable Agent Workflows [Codes](https://github.com/Marktechpost/AI-Tutorial-Codes-Included/blob/main/MCP%20Codes/stateless_async_mcp_protocol_demo_Marktechpost.ipynb) [Tutorial](https://www.marktechpost.com/2026/01/14/how-to-build-a-stateless-secure-and-asynchronous-mcp-style-protocol-for-scalable-agent-workflows/)
